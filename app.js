@@ -17,7 +17,10 @@ let noticeTimer;
 
 function showInstall(source) {
   installUrl.value = source.url;
-  installGuide.textContent = source.featured
+  document.querySelector("#install-title").textContent = source.guide ? "Copiar link do guia" : "Instalar fonte";
+  installGuide.textContent = source.guide
+    ? "Copie o endereço do guia de chaves do Nintendo Switch."
+    : source.featured
     ? "Baixe o JSON e importe o arquivo de catálogo nas configurações do MIMIC Launcher."
     : "Adicione o endereço abaixo como fonte no MIMIC Launcher.";
   installDownload.hidden = !source.featured;
@@ -99,4 +102,17 @@ async function loadCatalog() {
 
 loadCatalog().catch(() => {
   status.textContent = "Não foi possível carregar o catálogo. Recarregue a página para tentar novamente.";
+});
+
+const guideCopy = document.querySelector("#copy-switch-guide");
+guideCopy.addEventListener("click", async () => {
+  const guide = document.querySelector(".switch-guide");
+  try {
+    await navigator.clipboard.writeText(guide.href);
+    clearTimeout(noticeTimer);
+    notice.textContent = "Link do guia copiado.";
+    noticeTimer = setTimeout(() => { notice.textContent = ""; }, 2500);
+  } catch {
+    showInstall({ url: guide.href, guide: true });
+  }
 });

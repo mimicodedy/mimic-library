@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
 <title>MIMIC Library</title>
-<link rel="stylesheet" href="style.css?v=4">
-<script src="app.js?v=6" type="module"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script src="app.js?v=7" type="module"></script>
 </head>
 <body>
 <div class="layout">
@@ -19,7 +19,13 @@
 <div><h1 id="catalog-title">Biblioteca de fontes</h1><p>Encontre e adicione fontes ao MIMIC Launcher.</p></div>
 <div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" placeholder="Ex.: OpenTTD" disabled></div>
 </header>
-<section class="section-head" aria-label="Nintendo Switch"><a href="nintendo-switch.html">Chaves para ports de Nintendo Switch</a></section>
+<section class="switch-card" aria-labelledby="switch-title">
+<article>
+<h2 id="switch-title">Nintendo Switch · Chaves para ports</h2>
+<p>Configure os arquivos locais solicitados pelo port no MIMIC.</p>
+<div class="actions"><a class="switch-guide" href="nintendo-switch.html">Como instalar</a><button type="button" id="copy-switch-guide">Copiar</button></div>
+</article>
+</section>
 <section aria-labelledby="sources-title">
 <div class="section-head"><h2 id="sources-title">Fontes</h2><output id="count" aria-live="polite"></output></div>
 <section id="featured" aria-label="Fonte em destaque" hidden></section>
