@@ -95,6 +95,11 @@ async function loadCatalog() {
     status.textContent = query ? "Nenhuma fonte ou jogo encontrado." : "Nenhuma fonte publicada.";
   }
 
+  const installAll = document.querySelector("#install-all");
+  installAll.disabled = sources.length === 0;
+  installAll.addEventListener("click", () => {
+    window.location.href = "mimic-library://install/all";
+  });
   field.disabled = false;
   field.addEventListener("input", render);
   render();

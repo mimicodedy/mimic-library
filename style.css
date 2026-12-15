@@ -49,3 +49,6 @@ dialog form { margin-top: 14px; }
 
 .switch-card { margin-top: 14px; }
 .switch-guide { padding: 8px 13px; border-radius: 7px; background: #ffbb79; color: #321b0b; font-size: .825rem; font-weight: 650; text-decoration: none; }
+
+.bulk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.bulk-actions button:disabled { opacity: .55; cursor: default; }
