@@ -40,11 +40,7 @@ function card(source, description) {
   install.className = "primary";
   install.textContent = "Instalar";
   install.addEventListener("click", () => {
-    if (source.featured) {
-      window.location.href = "mimic-library://install/retro";
-      return;
-    }
-    showInstall(source);
+    window.location.href = "mimic-library://install/source?url=" + encodeURIComponent(source.url);
   });
 
   const copy = document.createElement("button");
