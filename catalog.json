@@ -1,5 +1,53 @@
 [
   {
+    "name": "FitGirl",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/fitgirl.json",
+    "games": []
+  },
+  {
+    "name": "SteamRIP",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/steamrip.json",
+    "games": []
+  },
+  {
+    "name": "DODI",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/dodi.json",
+    "games": []
+  },
+  {
+    "name": "Online-Fix",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/onlinefix.json",
+    "games": []
+  },
+  {
+    "name": "Redump",
+    "description": "Fonte externa",
+    "url": "https://wkeynhk.online/redump.json",
+    "games": []
+  },
+  {
+    "name": "GOG",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/gog.json",
+    "games": []
+  },
+  {
+    "name": "Xatab",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/xatab.json",
+    "games": []
+  },
+  {
+    "name": "ATOP Games",
+    "description": "Fonte externa",
+    "url": "https://hydralinks.cloud/sources/atop-games.json",
+    "games": []
+  },
+  {
     "name": "OpenTTD",
     "description": "Simulação de transporte de código aberto.",
     "url": "./sources/openttd.json",
