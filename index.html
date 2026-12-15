@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
 <title>MIMIC Library</title>
-<link rel="stylesheet" href="style.css?v=3">
-<script src="app.js?v=3" type="module"></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script src="app.js?v=4" type="module"></script>
 </head>
 <body>
 <div class="layout">
@@ -21,15 +21,16 @@
 </header>
 <section aria-labelledby="sources-title">
 <div class="section-head"><h2 id="sources-title">Fontes</h2><output id="count" aria-live="polite"></output></div>
+<section id="featured" aria-label="Fonte em destaque" hidden></section>
 <p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
 </section>
 </main>
 </div>
 <dialog id="install-dialog" aria-labelledby="install-title">
 <h2 id="install-title">Instalar fonte</h2>
-<p>Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>
+<p id="install-guide">Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>
 <label for="install-url">URL da fonte</label><input id="install-url" type="url" readonly>
-<form method="dialog"><button>Fechar</button></form>
+<form method="dialog"><a id="install-download" download hidden>Baixar JSON</a><button>Fechar</button></form>
 </dialog>
 <div class="notice" role="status" id="notice"></div>
 </body>

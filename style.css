@@ -40,3 +40,9 @@ dialog form { margin-top: 14px; }
   main { padding: 16px; }
   .page-head { grid-template-columns: 1fr; }
 }
+
+#featured { margin-bottom: 14px; }
+#featured article { border-color: #a97854; background: #34261e; padding: 18px; }
+#featured article h2 { font-size: 1.25rem; }
+#install-download { display: inline-block; margin-right: 12px; color: #ffbb79; }
+#install-download[hidden] { display: none; }

@@ -1,3 +1,4 @@
+const featured = document.querySelector("#featured");
 const field = document.querySelector("#query");
 const results = document.querySelector("#results");
 const count = document.querySelector("#count");
@@ -10,10 +11,17 @@ function normalize(value) {
 const installDialog = document.querySelector("#install-dialog");
 const installUrl = document.querySelector("#install-url");
 const notice = document.querySelector("#notice");
+const installGuide = document.querySelector("#install-guide");
+const installDownload = document.querySelector("#install-download");
 let noticeTimer;
 
-function showInstall(url) {
-  installUrl.value = url;
+function showInstall(source) {
+  installUrl.value = source.url;
+  installGuide.textContent = source.featured
+    ? "Baixe o JSON e importe o arquivo de catálogo nas configurações do MIMIC Launcher."
+    : "Adicione o endereço abaixo como fonte no MIMIC Launcher.";
+  installDownload.hidden = !source.featured;
+  installDownload.href = source.url;
   installDialog.showModal();
   installUrl.select();
 }
@@ -31,7 +39,7 @@ function card(source, description) {
   install.type = "button";
   install.className = "primary";
   install.textContent = "Instalar";
-  install.addEventListener("click", () => showInstall(source.url));
+  install.addEventListener("click", () => showInstall(source));
 
   const copy = document.createElement("button");
   copy.type = "button";
@@ -43,7 +51,7 @@ function card(source, description) {
       notice.textContent = "URL copiada.";
       noticeTimer = setTimeout(() => { notice.textContent = ""; }, 2500);
     } catch {
-      showInstall(source.url);
+      showInstall(source);
     }
   });
   actions.append(install, copy);
@@ -52,7 +60,7 @@ function card(source, description) {
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=4", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {
@@ -64,14 +72,21 @@ async function loadCatalog() {
   function render() {
     const query = normalize(field.value.trim());
     const cards = [];
+    const highlights = [];
     for (const source of sources) {
       const match = normalize(source.name + " " + source.description).includes(query);
       const games = match ? source.games : source.games.filter((title) => normalize(title).includes(query));
-      if (match || games.length) cards.push(card(source, match ? source.description : games.join(" · ")));
+      if (match || games.length) {
+        const list = source.featured ? highlights : cards;
+        list.push(card(source, match ? source.description : games.join(" · ")));
+      }
     }
+    featured.replaceChildren(...highlights);
+    featured.hidden = highlights.length === 0;
     results.replaceChildren(...cards);
-    count.textContent = cards.length === 1 ? "1 fonte" : cards.length + " fontes";
-    status.hidden = cards.length > 0;
+    const visible = cards.length + highlights.length;
+    count.textContent = visible === 1 ? "1 fonte" : visible + " fontes";
+    status.hidden = visible > 0;
     status.textContent = query ? "Nenhuma fonte ou jogo encontrado." : "Nenhuma fonte publicada.";
   }
 

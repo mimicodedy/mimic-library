@@ -1,5 +1,12 @@
 [
   {
+    "name": "Catálogo Retrô",
+    "description": "PlayStation, Xbox, Nintendo e outros sistemas em uma fonte JSON estática.",
+    "url": "./sources/catalogo-retro.json",
+    "games": [],
+    "featured": true
+  },
+  {
     "name": "FitGirl",
     "description": "Fonte externa",
     "url": "https://hydralinks.cloud/sources/fitgirl.json",
