@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Jogos de código aberto",
+    "description": "Fonte de exemplo com links para os projetos oficiais.",
+    "url": "./sources/open-source.json",
+    "games": [
+      "OpenTTD",
+      "Battle for Wesnoth"
+    ]
+  }
+]

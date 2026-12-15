@@ -1,0 +1,17 @@
+{
+  "name": "Jogos de código aberto",
+  "downloads": [
+    {
+      "title": "OpenTTD",
+      "uris": [
+        "https://www.openttd.org/downloads/openttd-releases/latest.html"
+      ]
+    },
+    {
+      "title": "Battle for Wesnoth",
+      "uris": [
+        "https://www.wesnoth.org/"
+      ]
+    }
+  ]
+}

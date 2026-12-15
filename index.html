@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
+<title>MIMIC Library</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span aria-hidden="true">▦</span> MIMIC<span class="light">Library</span></a><a href="https://github.com/mimicodedy/mimic-library">GitHub ↗</a></header>
+<main>
+<section class="hero"><div><h1>Fontes de jogos</h1><p>Encontre uma fonte e copie o endereço JSON para importar no seu launcher.</p></div><div class="art" aria-hidden="true"></div></section>
+<section class="catalog" aria-labelledby="catalog-title">
+<div class="section-head"><h2 id="catalog-title">Catálogo</h2><output id="count" aria-live="polite"></output></div>
+<label for="query">Buscar por fonte ou jogo</label>
+<input id="query" type="search" placeholder="Ex.: OpenTTD" disabled>
+<p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
+</section>
+</main>
+<footer>MIMIC Library</footer>
+</body>
+</html>
