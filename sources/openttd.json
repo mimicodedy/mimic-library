@@ -1,0 +1,11 @@
+{
+  "name": "OpenTTD",
+  "downloads": [
+    {
+      "title": "OpenTTD",
+      "uris": [
+        "https://www.openttd.org/downloads/openttd-releases/latest.html"
+      ]
+    }
+  ]
+}

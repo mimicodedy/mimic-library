@@ -5,20 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
 <title>MIMIC Library</title>
-<link rel="stylesheet" href="style.css">
-<script src="app.js" type="module"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="app.js?v=3" type="module"></script>
 </head>
 <body>
-<header class="top"><a class="brand" href="./"><span aria-hidden="true">▦</span> MIMIC<span class="light">Library</span></a><a href="https://github.com/mimicodedy/mimic-library">GitHub ↗</a></header>
+<div class="layout">
+<aside class="rail">
+<a class="brand" href="./"><span aria-hidden="true">▦</span><span>MIMIC <b>Library</b></span></a>
+<a class="repo" href="https://github.com/mimicodedy/mimic-library">GitHub ↗</a>
+</aside>
 <main>
-<section aria-labelledby="catalog-title">
-<div class="section-head">
-<div><h1 id="catalog-title">Fontes de jogos</h1><output id="count" aria-live="polite"></output></div>
-<div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" disabled></div>
-</div>
+<header class="page-head">
+<div><h1 id="catalog-title">Biblioteca de fontes</h1><p>Encontre e adicione fontes ao MIMIC Launcher.</p></div>
+<div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" placeholder="Ex.: OpenTTD" disabled></div>
+</header>
+<section aria-labelledby="sources-title">
+<div class="section-head"><h2 id="sources-title">Fontes demonstrativas</h2><output id="count" aria-live="polite"></output></div>
 <p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
 </section>
 </main>
+</div>
 <dialog id="install-dialog" aria-labelledby="install-title">
 <h2 id="install-title">Instalar fonte</h2>
 <p>Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>

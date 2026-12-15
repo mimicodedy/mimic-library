@@ -1,11 +1,26 @@
 [
   {
-    "name": "Jogos de código aberto",
-    "description": "Fonte de exemplo com links para os projetos oficiais.",
-    "url": "./sources/open-source.json",
+    "name": "OpenTTD",
+    "description": "Simulação de transporte de código aberto.",
+    "url": "./sources/openttd.json",
     "games": [
-      "OpenTTD",
+      "OpenTTD"
+    ]
+  },
+  {
+    "name": "Battle for Wesnoth",
+    "description": "Estratégia por turnos em um mundo de fantasia.",
+    "url": "./sources/wesnoth.json",
+    "games": [
       "Battle for Wesnoth"
+    ]
+  },
+  {
+    "name": "Luanti",
+    "description": "Plataforma de jogos de construção em blocos.",
+    "url": "./sources/luanti.json",
+    "games": [
+      "Luanti"
     ]
   }
 ]
