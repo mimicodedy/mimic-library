@@ -11,14 +11,20 @@
 <body>
 <header class="top"><a class="brand" href="./"><span aria-hidden="true">▦</span> MIMIC<span class="light">Library</span></a><a href="https://github.com/mimicodedy/mimic-library">GitHub ↗</a></header>
 <main>
-<section class="hero"><div><h1>Fontes de jogos</h1><p>Encontre uma fonte e copie o endereço JSON para importar no seu launcher.</p></div><div class="art" aria-hidden="true"></div></section>
-<section class="catalog" aria-labelledby="catalog-title">
-<div class="section-head"><h2 id="catalog-title">Catálogo</h2><output id="count" aria-live="polite"></output></div>
-<label for="query">Buscar por fonte ou jogo</label>
-<input id="query" type="search" placeholder="Ex.: OpenTTD" disabled>
+<section aria-labelledby="catalog-title">
+<div class="section-head">
+<div><h1 id="catalog-title">Fontes de jogos</h1><output id="count" aria-live="polite"></output></div>
+<div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" disabled></div>
+</div>
 <p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
 </section>
 </main>
-<footer>MIMIC Library</footer>
+<dialog id="install-dialog" aria-labelledby="install-title">
+<h2 id="install-title">Instalar fonte</h2>
+<p>Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>
+<label for="install-url">URL da fonte</label><input id="install-url" type="url" readonly>
+<form method="dialog"><button>Fechar</button></form>
+</dialog>
+<div class="notice" role="status" id="notice"></div>
 </body>
 </html>

@@ -7,34 +7,47 @@ function normalize(value) {
   return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase("pt-BR");
 }
 
-function card(source, games) {
+const installDialog = document.querySelector("#install-dialog");
+const installUrl = document.querySelector("#install-url");
+const notice = document.querySelector("#notice");
+let noticeTimer;
+
+function showInstall(url) {
+  installUrl.value = url;
+  installDialog.showModal();
+  installUrl.select();
+}
+
+function card(source, description) {
   const article = document.createElement("article");
-  const title = document.createElement("h3");
+  const title = document.createElement("h2");
   title.textContent = source.name;
-  const description = document.createElement("p");
-  description.textContent = source.description;
-  const entries = document.createElement("p");
-  entries.textContent = games.length ? games.join(" · ") : "Nenhum jogo listado";
+  const summary = document.createElement("p");
+  summary.textContent = description;
   const actions = document.createElement("div");
   actions.className = "actions";
+
+  const install = document.createElement("button");
+  install.type = "button";
+  install.className = "primary";
+  install.textContent = "Instalar";
+  install.addEventListener("click", () => showInstall(source.url));
+
   const copy = document.createElement("button");
   copy.type = "button";
-  copy.textContent = "Copiar URL";
-  const link = document.createElement("a");
-  link.href = source.url;
-  link.textContent = "Abrir JSON";
-  const feedback = document.createElement("span");
-  feedback.setAttribute("role", "status");
+  copy.textContent = "Copiar";
   copy.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(source.url);
-      feedback.textContent = "URL copiada.";
+      clearTimeout(noticeTimer);
+      notice.textContent = "URL copiada.";
+      noticeTimer = setTimeout(() => { notice.textContent = ""; }, 2500);
     } catch {
-      feedback.textContent = "Use o menu do link Abrir JSON para copiar o endereço.";
+      showInstall(source.url);
     }
   });
-  actions.append(copy, link, feedback);
-  article.append(title, description, entries, actions);
+  actions.append(install, copy);
+  article.append(title, summary, actions);
   return article;
 }
 
@@ -54,7 +67,7 @@ async function loadCatalog() {
     for (const source of sources) {
       const match = normalize(source.name + " " + source.description).includes(query);
       const games = match ? source.games : source.games.filter((title) => normalize(title).includes(query));
-      if (match || games.length) cards.push(card(source, games));
+      if (match || games.length) cards.push(card(source, match ? source.description : games.join(" · ")));
     }
     results.replaceChildren(...cards);
     count.textContent = cards.length === 1 ? "1 fonte" : cards.length + " fontes";
