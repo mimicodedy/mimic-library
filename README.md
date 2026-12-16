@@ -13,3 +13,7 @@ Para visualizar localmente, sirva a raiz do projeto por HTTP.
 Edite `sources/catalogo-retro.json` mantendo os jogos nas listas de `platforms`. Cada link é uma entrada em `links` com quatro campos na ordem edição, descrição, provedor e URL.
 
 Rode `node atualizar-versao-retro.cjs` e publique o catálogo e `sources/catalogo-retro-version.json` no mesmo commit. O MIMIC consulta só o arquivo de versão para oferecer a atualização. Quem já instalou continua com a cópia local até clicar em Atualizar.
+
+## LuaTools
+
+[Repositorio oficial do LuaTools](https://github.com/madoiscool/LuaTools)
