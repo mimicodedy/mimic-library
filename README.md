@@ -10,6 +10,10 @@ As fontes de exemplo contêm links para páginas oficiais de projetos de código
 
 Para visualizar localmente, sirva a raiz do projeto por HTTP.
 
+## LuaTools
+
+O cartão do LuaTools usa o link de `sources/luatools.json` tanto em **Instalar fonte** quanto em **Copiar**. O MIMIC reconhece o tipo da fonte e verifica a versão antes de preparar o Portable. O arquivo HTML anterior é mantido por compatibilidade.
+
 ## Atualizar o Catálogo Retrô
 
 Edite `sources/catalogo-retro.json` mantendo os jogos nas listas de `platforms`. Cada link é uma entrada em `links` com quatro campos na ordem edição, descrição, provedor e URL.

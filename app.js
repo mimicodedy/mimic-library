@@ -16,14 +16,17 @@ const installDownload = document.querySelector("#install-download");
 let noticeTimer;
 
 function showInstall(source) {
+  const lua = source.type === "luatools";
   installUrl.value = source.url;
   document.querySelector("#install-title").textContent = source.guide ? "Copiar link do guia" : "Instalar fonte";
   installGuide.textContent = source.guide
     ? "Copie o endereço do guia de chaves do Nintendo Switch."
+    : lua
+    ? "Cole este link em Configurações → Fonte de downloads → Adicionar fonte no MIMIC."
     : source.featured
     ? "Baixe o JSON e importe o arquivo de catálogo nas configurações do MIMIC Launcher."
     : "Adicione o endereço abaixo como fonte no MIMIC Launcher.";
-  installDownload.hidden = !source.featured;
+  installDownload.hidden = !source.featured || lua;
   installDownload.href = source.url;
   installDialog.showModal();
   installUrl.select();
@@ -41,7 +44,7 @@ function card(source, description) {
   const install = document.createElement("button");
   install.type = "button";
   install.className = "primary";
-  install.textContent = "Instalar";
+  install.textContent = source.type === "luatools" ? "Instalar fonte" : "Instalar";
   install.addEventListener("click", () => {
     window.location.href = "mimic-library://install/source?url=" + encodeURIComponent(source.url);
   });
@@ -60,12 +63,24 @@ function card(source, description) {
     }
   });
   actions.append(install, copy);
+  if (source.type === "luatools") {
+    article.id = "luatools";
+    for (const [label, href] of [
+      ["Licença MIT", "./extensoes/luatools/1.3.4/LICENSE.txt"],
+      ["Versão original", "https://github.com/madoiscool/LuaTools/releases/tag/v1.3.4"]
+    ]) {
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = label;
+      actions.append(link);
+    }
+  }
   article.append(title, summary, actions);
   return article;
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json?v=8", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=9", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {

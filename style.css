@@ -42,6 +42,9 @@ dialog form { margin-top: 14px; }
 }
 
 #featured { margin-bottom: 14px; }
+#featured article + article { margin-top: 12px; }
+#luatools .actions { flex-wrap: wrap; align-items: center; }
+#luatools a { color: #ffbb79; font-size: .825rem; margin-left: 5px; }
 #featured article { border-color: #a97854; background: #34261e; padding: 18px; }
 #featured article h2 { font-size: 1.25rem; }
 #install-download { display: inline-block; margin-right: 12px; color: #ffbb79; }

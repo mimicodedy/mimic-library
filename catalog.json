@@ -1,5 +1,13 @@
 [
   {
+    "name": "LuaTools",
+    "description": "Jogos de PC pela Steam. O MIMIC prepara o LuaTools Portable 1.3.4 e solicita a confirmação pelo Discord. Requer .NET Desktop Runtime 8.",
+    "url": "./sources/luatools.json",
+    "games": [],
+    "type": "luatools",
+    "featured": true
+  },
+  {
     "name": "Catálogo Retrô",
     "description": "PlayStation, Xbox, Nintendo e outros sistemas em uma fonte JSON estática.",
     "url": "./sources/catalogo-retro.json",
