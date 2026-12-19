@@ -7,6 +7,14 @@
     "featured": true
   },
   {
+    "name": "Depot LuaTools",
+    "description": "Fonte local para PC. Requer o servidor LuaTools Local em execução na porta 48719 e o jogo já baixado em LuaTools Depots.",
+    "url": "./sources/depot-luatools.json",
+    "games": [
+      "Five Nights at Freddy's"
+    ]
+  },
+  {
     "name": "FitGirl",
     "description": "Fonte externa",
     "url": "https://hydralinks.cloud/sources/fitgirl.json",
