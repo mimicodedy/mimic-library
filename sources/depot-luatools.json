@@ -2,10 +2,11 @@
   "name": "Depot LuaTools",
   "downloads": [
     {
-      "title": "Five Nights at Freddy's",
+      "title": "OpenTTD",
       "uris": [
-        "http://127.0.0.1:48719/319510.zip"
-      ]
+        "https://cdn.openttd.org/openttd-releases/14.1/openttd-14.1-windows-win64.zip"
+      ],
+      "fileSize": "Windows x64 14.1"
     }
   ]
 }

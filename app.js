@@ -60,12 +60,19 @@ function card(source, description) {
     }
   });
   actions.append(install, copy);
+  if (source.file === "./sources/depot-luatools.html") {
+    const file = document.createElement("a");
+    file.href = source.file;
+    file.download = "Depot-LuaTools.html";
+    file.textContent = "Baixar HTML";
+    actions.append(file);
+  }
   article.append(title, summary, actions);
   return article;
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json?v=4", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=5", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {

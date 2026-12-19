@@ -8,11 +8,12 @@
   },
   {
     "name": "Depot LuaTools",
-    "description": "Fonte local para PC. Requer o servidor LuaTools Local em execução na porta 48719 e o jogo já baixado em LuaTools Depots.",
+    "description": "Teste com OpenTTD 14.1 para Windows x64, pelo site oficial. Instalar usa o navegador. Importar o HTML permite baixar no MIMIC e substitui o catálogo unificado de PC. Sem acesso aos depots Steam.",
     "url": "./sources/depot-luatools.json",
     "games": [
-      "Five Nights at Freddy's"
-    ]
+      "OpenTTD"
+    ],
+    "file": "./sources/depot-luatools.html"
   },
   {
     "name": "FitGirl",
