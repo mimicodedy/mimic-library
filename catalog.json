@@ -7,15 +7,6 @@
     "featured": true
   },
   {
-    "name": "Depot LuaTools",
-    "description": "Teste com OpenTTD 14.1 para Windows x64, pelo site oficial. Instalar usa o navegador. Importar o HTML permite baixar no MIMIC e substitui o catálogo unificado de PC. Sem acesso aos depots Steam.",
-    "url": "./sources/depot-luatools.json",
-    "games": [
-      "OpenTTD"
-    ],
-    "file": "./sources/depot-luatools.html"
-  },
-  {
     "name": "FitGirl",
     "description": "Fonte externa",
     "url": "https://hydralinks.cloud/sources/fitgirl.json",
