@@ -8,6 +8,12 @@
     "featured": true
   },
   {
+    "name": "LuaTools (extensão de teste)",
+    "description": "Versão em teste da fonte LuaTools como extensão assinada. Funciona só no mimic de teste de extensões.",
+    "url": "./extensoes/mimic-luatools/luatools.json",
+    "games": []
+  },
+  {
     "name": "Catálogo Retrô",
     "description": "PlayStation, Xbox, Nintendo e outros sistemas em uma fonte JSON estática.",
     "url": "./sources/catalogo-retro.json",
