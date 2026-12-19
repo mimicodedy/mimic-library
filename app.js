@@ -38,23 +38,6 @@ function card(source, description) {
   const actions = document.createElement("div");
   actions.className = "actions";
 
-  if (source.file) {
-    summary.textContent = source.description;
-    const download = document.createElement("button");
-    download.type = "button";
-    download.className = "primary";
-    download.textContent = "Baixar catálogo HTML";
-    download.addEventListener("click", () => {
-      const link = document.createElement("a");
-      link.href = "./sources/depot-luatools.html";
-      link.download = "Depot-LuaTools.html";
-      link.click();
-    });
-    actions.append(download);
-    article.append(title, summary, actions);
-    return article;
-  }
-
   const install = document.createElement("button");
   install.type = "button";
   install.className = "primary";
@@ -82,22 +65,13 @@ function card(source, description) {
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json?v=6", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=7", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {
     const url = new URL(source.url, import.meta.url);
     if (!["https:", "http:"].includes(url.protocol)) throw new Error("URL inválida");
     return { ...source, url: url.href };
-  });
-
-  // O instalador em lote lê catalog.json e só aceita fontes por URL.
-  sources.unshift({
-    name: "Depot LuaTools",
-    games: ["OpenTTD"],
-    file: true,
-    featured: true,
-    description: "OpenTTD 14.1 para Windows x64. Download direto do site oficial pelo MIMIC. Em Adicionar fonte, importe o HTML separadamente. Isso substitui o catálogo unificado de PC. Remova a versão por link se já a instalou."
   });
 
   function render() {
