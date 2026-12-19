@@ -7,14 +7,6 @@
     "featured": true
   },
   {
-    "name": "Depot LuaTools",
-    "description": "OpenTTD 14.1 para Windows x64 pelo servidor oficial. Use Instalar ou Copiar na versão de teste do MIMIC para baixar dentro do aplicativo. Versões anteriores abrem o navegador.",
-    "url": "./sources/depot-luatools.json",
-    "games": [
-      "OpenTTD"
-    ]
-  },
-  {
     "name": "FitGirl",
     "description": "Fonte externa",
     "url": "https://hydralinks.cloud/sources/fitgirl.json",

@@ -65,7 +65,7 @@ function card(source, description) {
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json?v=7", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=8", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {
