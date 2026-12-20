@@ -12,7 +12,7 @@ Para visualizar localmente, sirva a raiz do projeto por HTTP.
 
 ## LuaTools
 
-O cartão do LuaTools usa o link de `sources/luatools.json` tanto em **Instalar fonte** quanto em **Copiar**. O MIMIC reconhece o tipo da fonte e verifica a versão antes de preparar o Portable. O arquivo HTML anterior é mantido por compatibilidade.
+O cartão do LuaTools aponta para a extensão assinada `extensoes/luatools/luatools.json`, usada tanto em **Instalar fonte** quanto em **Copiar**. O MIMIC confere a assinatura, instala o pacote (`luatools-<versão>.zip`) e a extensão baixa o LuaTools Portable de `extensoes/luatools/1.3.4/`. Versões novas da extensão são geradas e assinadas por `codigo-fonte\extensoes\Publicar-extensao.ps1` no código do mimic.
 
 ## Atualizar o Catálogo Retrô
 
