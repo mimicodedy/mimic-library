@@ -14,6 +14,8 @@ Para visualizar localmente, sirva a raiz do projeto por HTTP.
 
 O cartão do LuaTools aponta para a extensão assinada `extensoes/luatools/luatools.json`, usada tanto em **Instalar fonte** quanto em **Copiar**. O MIMIC confere a assinatura, instala o pacote (`luatools-<versão>.zip`) e a extensão baixa o LuaTools Portable de `extensoes/luatools/1.3.4/`. Versões novas da extensão são geradas e assinadas por `codigo-fonte\extensoes\Publicar-extensao.ps1` no código do mimic.
 
+Requisitos mostrados no cartão: conta do Discord (login do LuaTools), Steam instalada para procurar e baixar, Steam conectada numa conta para jogar e Windows 64 bits (o .NET 8 é baixado pela extensão se faltar).
+
 ## Atualizar o Catálogo Retrô
 
 Edite `sources/catalogo-retro.json` mantendo os jogos nas listas de `platforms`. Cada link é uma entrada em `links` com quatro campos na ordem edição, descrição, provedor e URL.

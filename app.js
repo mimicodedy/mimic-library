@@ -75,12 +75,32 @@ function card(source, description) {
       actions.append(link);
     }
   }
-  article.append(title, summary, actions);
+  const parts = [title, summary];
+  if (source.type === "luatools") {
+    const box = document.createElement("div");
+    box.className = "requisitos";
+    const head = document.createElement("h3");
+    head.textContent = "Requisitos";
+    const list = document.createElement("ul");
+    for (const item of [
+      "Conta do Discord: o LuaTools pede para entrar com ela na primeira vez.",
+      "Steam instalada neste computador: sem ela, não dá para procurar nem baixar os jogos.",
+      "Steam conectada na sua conta para jogar: o MIMIC abre a Steam e espera ela entrar.",
+      "Windows 64 bits. O .NET 8 que o LuaTools usa é baixado sozinho se faltar."
+    ]) {
+      const li = document.createElement("li");
+      li.textContent = item;
+      list.append(li);
+    }
+    box.append(head, list);
+    parts.push(box);
+  }
+  article.append(...parts, actions);
   return article;
 }
 
 async function loadCatalog() {
-  const response = await fetch(new URL("./catalog.json?v=9", import.meta.url));
+  const response = await fetch(new URL("./catalog.json?v=10", import.meta.url));
   if (!response.ok) throw new Error("Falha ao carregar o catálogo");
   const catalog = await response.json();
   const sources = catalog.map((source) => {

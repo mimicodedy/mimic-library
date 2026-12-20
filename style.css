@@ -55,3 +55,7 @@ dialog form { margin-top: 14px; }
 
 .bulk-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .bulk-actions button:disabled { opacity: .55; cursor: default; }
+
+.requisitos { margin: 0 0 13px; padding: 10px 12px; border: 1px solid #543c2e; border-radius: 8px; background: #1b1714; }
+.requisitos h3 { margin: 0 0 6px; color: #ffbb79; font-size: .825rem; }
+.requisitos ul { margin: 0; padding-left: 18px; color: #d3c2b3; font-size: .825rem; line-height: 1.45; }

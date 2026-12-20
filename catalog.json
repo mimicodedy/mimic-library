@@ -1,7 +1,7 @@
 [
   {
     "name": "LuaTools",
-    "description": "Jogos de PC pela Steam. O MIMIC instala a extensão assinada, prepara o LuaTools Portable 1.3.4 e pede a confirmação pelo Discord. Requer .NET Desktop Runtime 8.",
+    "description": "Jogos de PC pela Steam. O MIMIC instala a extensão assinada, prepara o LuaTools Portable 1.3.4 e pede a confirmação pelo Discord.",
     "url": "./extensoes/luatools/luatools.json",
     "games": [],
     "type": "luatools",
