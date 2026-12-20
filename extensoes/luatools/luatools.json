@@ -2,9 +2,9 @@
     "tipo":  "mimic-extensao",
     "id":  "luatools",
     "nome":  "LuaTools",
-    "versao":  "1.0.9",
+    "versao":  "1.0.10",
     "descricao":  "Jogos da Steam pelo LuaTools",
-    "pacote":  "luatools-1.0.9.zip",
-    "sha256":  "3ECED922BF342A32D9389710937C8CABA140772D2370A4157DDB137B5DB4414C",
-    "assinatura":  "fzrdGGwHjyskGCOwgxBpRef8hDQ8vRtF+B3OgNqGjA1gVMSIgtBM2souAe0/CiDIIQg6lSJNdOy4zonv+gwh9wNDJ7Lzvxf1ym2NIxQPJML2z8qcGdFeBVF52K2V1nUuH/DaNE2G1wFbK8BhQ8NdMDXys3H0D1XdolvEK1z8vGW7xnXdShn8GE+m4JWXupHS2GD16cCSuXp0G9Zmqw9KAUAISnkQtK3O0VLe/5Yg5TNrqsb6jbeI6ugDtzDU7LZEjCng2fREcs9OqwhV1izsRZhEEwD6Jg3aX5ndkiD3MS46atyfMRppuct1tVpm6ecldoztRlSMqh7Rg4caugjcdw=="
+    "pacote":  "luatools-1.0.10.zip",
+    "sha256":  "7BE674E0379557DBA2AA09620E51947B61BDECCD6247790417C43C8DD5117943",
+    "assinatura":  "h86zn/jYzJD5BosZpNAn8Kc4Hkih+0i7Dbz/EnVkELVpUo1CCQSccXYOqd1mnkrohrXCIavtWtST9ymQ7LEqiwt4+VKIQp2nJz8zYmCf1M+95ifOkj1NhSq0Fiu1m9nIZhVlxaZ0U0wgLCU3iuugJ/atX89ah1laAFoQ2jruBJOFUoH3SoavdVWYMkS9FCWDGRzsW6BHCGtpeUo/gMWkkwBgt8aaBJWloMsKmwcM7w0FP9lSzCzTkyAssZQu6C7uw9NFPxRNrJvFmDotQdl1TbfsySdgSJGjmw09c1U1h7xEgcmMj9gw2ZxHZU22/Qa9Z9uOY/kykBKGXuUVof5sSQ=="
 }
