@@ -10,6 +10,8 @@ As fontes de exemplo contêm links para páginas oficiais de projetos de código
 
 Para visualizar localmente, sirva a raiz do projeto por HTTP.
 
+O site abre em inglês e tem seletor de idioma (inglês, português e espanhol). Os textos ficam em `i18n.js`. O `catalog.json` continua em português porque o MIMIC também o lê: as traduções dos nomes e descrições das fontes ficam em `i18n.js` (chaves `name.<nome>` e `src.<nome>`).
+
 ## LuaTools
 
 O cartão do LuaTools aponta para a extensão assinada `extensoes/luatools/luatools.json`, usada tanto em **Instalar fonte** quanto em **Copiar**. O MIMIC confere a assinatura, instala o pacote (`luatools-<versão>.zip`) e a extensão baixa o LuaTools Portable de `extensoes/luatools/1.3.4/`. Versões novas da extensão são geradas e assinadas por `codigo-fonte\extensoes\Publicar-extensao.ps1` no código do mimic.

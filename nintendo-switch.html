@@ -1,13 +1,17 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en" data-i18n-title="switch.h1">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nintendo Switch · MIMIC Library</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=9">
+<script type="module">
+import { languagePicker } from "./i18n.js?v=1";
+languagePicker(document.querySelector("#lang-slot"));
+</script>
 <main>
-<p><a href="./">Voltar ao MIMIC Library</a></p>
-<h1>Chaves para ports de Nintendo Switch</h1>
-<article><h2>prod.keys</h2><p>Quando o MIMIC pedir as chaves, selecione o arquivo extraído do seu Nintendo Switch. O launcher também procura o arquivo ao lado do jogo e em pastas de emuladores.</p></article>
-<article><h2>title.keys</h2><p>Use apenas se a ferramenta do port pedir chaves de título. O arquivo deve conter a chave correspondente ao Rights ID do conteúdo.</p></article>
+<div class="switch-top"><p><a href="./" data-i18n="switch.back">Back to MIMIC Library</a></p><div id="lang-slot"></div></div>
+<h1 data-i18n="switch.h1">Keys for Nintendo Switch ports</h1>
+<article><h2>prod.keys</h2><p data-i18n="switch.prod">When MIMIC asks for the keys, select the file dumped from your Nintendo Switch. The launcher also looks for the file next to the game and in emulator folders.</p></article>
+<article><h2>title.keys</h2><p data-i18n="switch.titlekeys">Use only if the port's tool asks for title keys. The file must contain the key that matches the content's Rights ID.</p></article>
 </main>
 </html>

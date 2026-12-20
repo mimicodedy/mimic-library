@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en" data-i18n-title="page.title">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
+<meta name="description" content="Catalog of game sources for MIMIC Library." data-i18n-content="page.description">
 <title>MIMIC Library</title>
-<link rel="stylesheet" href="style.css?v=8">
-<script src="app.js?v=13" type="module"></script>
+<link rel="stylesheet" href="style.css?v=9">
+<script src="app.js?v=14" type="module"></script>
 </head>
 <body>
 <div class="layout">
@@ -16,28 +16,28 @@
 </aside>
 <main>
 <header class="page-head">
-<div><h1 id="catalog-title">Biblioteca de fontes</h1><p>Encontre e adicione fontes ao MIMIC Launcher.</p></div>
-<div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" placeholder="Ex.: OpenTTD" disabled></div>
+<div><h1 id="catalog-title" data-i18n="head.title">Source library</h1><p data-i18n="head.text">Find and add sources to MIMIC Launcher.</p></div>
+<div class="search"><label for="query" data-i18n="search.label">Search source or game</label><input id="query" type="search" placeholder="E.g. OpenTTD" data-i18n-placeholder="search.placeholder" disabled></div>
 </header>
 <section class="switch-card" aria-labelledby="switch-title">
 <article>
-<h2 id="switch-title">Nintendo Switch · Chaves para ports</h2>
-<p>Configure os arquivos locais solicitados pelo port no MIMIC.</p>
-<div class="actions"><a class="switch-guide" href="nintendo-switch.html">Como instalar</a><button type="button" id="copy-switch-guide">Copiar</button></div>
+<h2 id="switch-title" data-i18n="switch.title">Nintendo Switch · Keys for ports</h2>
+<p data-i18n="switch.text">Set up the local files the port asks for in MIMIC.</p>
+<div class="actions"><a class="switch-guide" href="nintendo-switch.html" data-i18n="switch.how">How to install</a><button type="button" id="copy-switch-guide" data-i18n="copy">Copy</button></div>
 </article>
 </section>
 <section aria-labelledby="sources-title">
-<div class="section-head"><h2 id="sources-title">Fontes</h2><div class="bulk-actions"><output id="count" aria-live="polite"></output><button id="install-all" class="primary" type="button" disabled>Instalar todas</button></div></div>
-<section id="featured" aria-label="Fonte em destaque" hidden></section>
-<p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
+<div class="section-head"><h2 id="sources-title" data-i18n="sources.title">Sources</h2><div class="bulk-actions"><output id="count" aria-live="polite"></output><button id="install-all" class="primary" type="button" data-i18n="install.all" disabled>Install all</button></div></div>
+<section id="featured" aria-label="Featured sources" data-i18n-aria="sources.featured" hidden></section>
+<p id="load-status" role="status" data-i18n="loading">Loading sources…</p><div id="results"></div>
 </section>
 </main>
 </div>
 <dialog id="install-dialog" aria-labelledby="install-title">
-<h2 id="install-title">Instalar fonte</h2>
-<p id="install-guide">Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>
-<label for="install-url">URL da fonte</label><input id="install-url" type="url" readonly>
-<form method="dialog"><a id="install-download" download hidden>Baixar JSON</a><button>Fechar</button></form>
+<h2 id="install-title">Install source</h2>
+<p id="install-guide">Add the address below as a source in MIMIC Launcher.</p>
+<label for="install-url" data-i18n="dialog.url">Source URL</label><input id="install-url" type="url" readonly>
+<form method="dialog"><a id="install-download" download hidden data-i18n="dialog.download">Download JSON</a><button data-i18n="dialog.close">Close</button></form>
 </dialog>
 <div class="notice" role="status" id="notice"></div>
 </body>

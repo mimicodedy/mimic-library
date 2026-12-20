@@ -59,3 +59,11 @@ dialog form { margin-top: 14px; }
 .requisitos { margin: 0 0 13px; padding: 10px 12px; border: 1px solid #543c2e; border-radius: 8px; background: #1b1714; }
 .requisitos h3 { margin: 0 0 6px; color: #ffbb79; font-size: .825rem; }
 .requisitos ul { margin: 0; padding-left: 18px; color: #d3c2b3; font-size: .825rem; line-height: 1.45; }
+
+.lang { display: flex; flex-direction: column; gap: 4px; }
+.lang label { margin: 0; color: #d3c2b3; font-size: .75rem; }
+select { min-height: 34px; padding: 5px 8px; border: 1px solid #625041; border-radius: 7px; background: #1b1714; color: inherit; font: inherit; font-size: .825rem; cursor: pointer; }
+.switch-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+@media (max-width: 760px) { .rail .lang { margin-top: 0; flex-direction: row; align-items: center; gap: 8px; } }
+.rail .repo { white-space: nowrap; }
+@media (max-width: 540px) { .rail .lang label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
