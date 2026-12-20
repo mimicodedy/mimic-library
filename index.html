@@ -3,42 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Catálogo de fontes de jogos do MIMIC Library.">
-<title>MIMIC Library</title>
-<link rel="stylesheet" href="style.css?v=7">
-<script src="app.js?v=12" type="module"></script>
+<title>mimic Library — jogos livres para instalar com um clique</title>
+<meta name="description" content="A biblioteca de fontes do mimic: jogos livres e de código aberto, prontos para instalar no mimic com um clique.">
+<meta name="theme-color" content="#0f1016">
+<link rel="icon" type="image/svg+xml" href="img/mimic-icone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261220">
+<script src="app.js?v=20261220" type="module"></script>
 </head>
 <body>
-<div class="layout">
-<aside class="rail">
-<a class="brand" href="./"><span aria-hidden="true">▦</span><span>MIMIC <b>Library</b></span></a>
-<a class="repo" href="https://github.com/mimicodedy/mimic-library">GitHub ↗</a>
-</aside>
-<main>
-<header class="page-head">
-<div><h1 id="catalog-title">Biblioteca de fontes</h1><p>Encontre e adicione fontes ao MIMIC Launcher.</p></div>
-<div class="search"><label for="query">Buscar fonte ou jogo</label><input id="query" type="search" placeholder="Ex.: OpenTTD" disabled></div>
+
+<header class="nav">
+  <a class="logo" href="./"><img src="img/mimic-icone.svg" alt="" width="34" height="34"><span>mimic <b>Library</b></span></a>
+  <nav class="links" aria-label="Seções">
+    <a href="#fontes">Fontes</a>
+    <a href="#como">Como funciona</a>
+    <a href="#guias">Guias</a>
+  </nav>
+  <div class="nav-right">
+    <a class="ghost-btn" href="https://github.com/mimicodedy/mimic-library" target="_blank" rel="noopener">GitHub</a>
+    <a class="red-btn" href="https://mimicodedy.github.io/Mimic-Launcher/#baixar">Baixar o mimic</a>
+  </div>
 </header>
-<section class="switch-card" aria-labelledby="switch-title">
-<article>
-<h2 id="switch-title">Nintendo Switch · Chaves para ports</h2>
-<p>Configure os arquivos locais solicitados pelo port no MIMIC.</p>
-<div class="actions"><a class="switch-guide" href="nintendo-switch.html">Como instalar</a><button type="button" id="copy-switch-guide">Copiar</button></div>
-</article>
-</section>
-<section aria-labelledby="sources-title">
-<div class="section-head"><h2 id="sources-title">Fontes</h2><div class="bulk-actions"><output id="count" aria-live="polite"></output><button id="install-all" class="primary" type="button" disabled>Instalar todas</button></div></div>
-<section id="featured" aria-label="Fonte em destaque" hidden></section>
-<p id="load-status" role="status">Carregando fontes…</p><div id="results"></div>
-</section>
+
+<main>
+  <section class="hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span>Grátis e de código aberto</p>
+      <h1>Jogos livres, <em>prontos para jogar</em> no mimic.</h1>
+      <p class="lead">Escolha uma fonte, clique em <b>Instalar no mimic</b> e ela entra nas suas fontes de download. Tudo vem do site oficial de cada projeto.</p>
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr" for="query">Buscar jogo ou gênero</label>
+        <input id="query" type="search" placeholder="Buscar jogo ou gênero — ex.: estratégia" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" aria-label="Filtrar por gênero"></div>
+    </div>
+    <img class="mascot" src="img/mimic-rosto.svg" alt="" aria-hidden="true">
+  </section>
+
+  <section id="fontes" class="block">
+    <div class="block-head">
+      <h2>Fontes</h2>
+      <output id="count" aria-live="polite"></output>
+    </div>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Nenhuma fonte encontrada. Tente outro nome ou gênero.</p>
+  </section>
+
+  <section id="como" class="block">
+    <div class="block-head"><h2>Como funciona</h2></div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Tenha o mimic</h3><p>Baixe o mimic grátis para Windows 10 ou 11. Ele registra os links da Library sozinho.</p></li>
+      <li><span class="n">2</span><h3>Clique em Instalar</h3><p>O navegador pergunta se pode abrir o mimic. Confirme e a fonte entra em <b>Configurações → Fonte de downloads</b>.</p></li>
+      <li><span class="n">3</span><h3>Jogue</h3><p>Procure o jogo no mimic e escolha a fonte na hora de baixar. O download sai do site oficial do projeto.</p></li>
+    </ol>
+    <p class="hint">O botão não abriu nada? Use <b>Copiar link</b> e cole em <b>Configurações → Fonte de downloads → Adicionar fonte</b>.</p>
+  </section>
+
+  <section id="guias" class="block">
+    <div class="block-head"><h2>Guias</h2></div>
+    <a class="guide" href="nintendo-switch.html">
+      <span class="guide-i" aria-hidden="true">🔑</span>
+      <span><b>Chaves para ports de Nintendo Switch</b><small>Onde o mimic procura o prod.keys e o title.keys do seu console.</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="guide" href="https://github.com/mimicodedy/mimic-library/issues" target="_blank" rel="noopener">
+      <span class="guide-i" aria-hidden="true">💡</span>
+      <span><b>Sugira um jogo livre</b><small>Conhece um jogo de código aberto ou de distribuição livre que devia estar aqui? Conte para a gente.</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
 </main>
-</div>
-<dialog id="install-dialog" aria-labelledby="install-title">
-<h2 id="install-title">Instalar fonte</h2>
-<p id="install-guide">Adicione o endereço abaixo como fonte no MIMIC Launcher.</p>
-<label for="install-url">URL da fonte</label><input id="install-url" type="url" readonly>
-<form method="dialog"><a id="install-download" download hidden>Baixar JSON</a><button>Fechar</button></form>
-</dialog>
-<div class="notice" role="status" id="notice"></div>
+
+<footer class="foot">
+  <a class="logo" href="./"><img src="img/mimic-icone.svg" alt="" width="28" height="28"><span>mimic <b>Library</b></span></a>
+  <p>Os jogos pertencem aos seus projetos e são distribuídos pelas licenças deles. A Library só aponta para os sites oficiais.</p>
+  <nav><a href="https://mimicodedy.github.io/Mimic-Launcher/">Site do mimic</a><a href="https://github.com/mimicodedy/mimic-library">GitHub</a></nav>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
 </body>
 </html>
